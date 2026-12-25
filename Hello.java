@@ -14,3 +14,10 @@ class Hi{
         return a+b;
     }
 }
+class hello{
+    int sum(){
+        int a=10;
+        int b=20;
+        return a+b;
+    }
+}
